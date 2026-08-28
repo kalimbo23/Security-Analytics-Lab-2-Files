@@ -1,0 +1,16 @@
+session_id,session_start,user_id,probability_score,interpretation
+CASE-KYC-01,2026-09-11 18:33:00,mhaingura,0.9111876498106276,impossible travel; privilege mismatch; high-risk destination; high-risk process behaviour; new device; off-hours
+CASE-VPN-01,2026-09-11 18:18:00,mhaingura,0.9007787643072404,impossible travel; privilege mismatch; high-risk destination; high-risk process behaviour; new device; off-hours
+CASE-EXFIL-01,2026-09-12 00:35:00,mhaingura,0.8787012099999584,impossible travel; privilege mismatch; large external upload (284 MB); high-risk destination; high-risk process behaviour; new device; off-hours
+S00232,2026-09-13 21:58:00,nambala,0.8660646265225932,privilege mismatch
+S00300,2026-09-12 13:16:00,ntinda,0.8548660424193997,new device
+CASE-EXFIL-02,2026-09-12 00:43:00,mhaingura,0.8293202082917439,impossible travel; privilege mismatch; large external upload (972 MB); high-risk destination; high-risk process behaviour; new device; off-hours
+S00072,2026-09-13 17:40:00,ntinda,0.8250569901557999,impossible travel; privilege mismatch
+S00195,2026-09-12 11:39:00,mhaingura,0.8186694433550927,elevated behavioural deviation from peer baseline
+S00233,2026-09-09 05:32:00,tkamati,0.8119608774930928,elevated behavioural deviation from peer baseline
+S00223,2026-09-10 01:37:00,haufiku,0.7861430829402462,elevated behavioural deviation from peer baseline
+S00427,2026-09-12 23:21:00,sihuhua,0.7856178383532206,elevated behavioural deviation from peer baseline
+S00278,2026-09-08 08:51:00,katjiuongua,0.7783795814293742,new device
+S00015,2026-09-12 01:12:00,haufiku,0.7781866444967606,elevated behavioural deviation from peer baseline
+S00197,2026-09-10 16:10:00,amupanda,0.7764562878065988,high-risk process behaviour
+S00290,2026-09-08 05:54:00,nnakale,0.766456069901353,new device
